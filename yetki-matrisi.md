@@ -1,0 +1,1 @@
+Yetki matrisi aşağıdaki gibidir.
